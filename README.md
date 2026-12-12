@@ -1,1 +1,1 @@
-![Downloads](https://img.shields.io/github/downloads/TÊN_NICK/TÊN_REPO/total)
+![Downloads](https://img.shields.io/github/downloads/PicassTuan/gemini-fast-input/total)
