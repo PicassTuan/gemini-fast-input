@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Gemini Virtual Fast Input",
+  "version": "1.0",
+  "description": "PicassTuan",
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "action": {
+    "default_title": "Gemini Virtual Fast Input",
+    "default_icon": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://gemini.google.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
