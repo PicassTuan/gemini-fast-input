@@ -1,6 +1,6 @@
 # ⚡ Gemini Virtual Fast Input
 
-![Downloads](https://img.shields.io/github/downloads/PicassTuan/gemini-fast-input/total?style=flat-square&color=blue)
+![Downloads](https://img.shields.io/github/downloads/PicassTuan/gemini-fast-input/total?style=flat-square&color=blue&v=2)
 ![Release](https://img.shields.io/github/v/release/PicassTuan/gemini-fast-input?style=flat-square&color=green)
 ![Manifest V3](https://img.shields.io/badge/Manifest-V3-orange?style=flat-square)
 
