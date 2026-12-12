@@ -62,6 +62,6 @@ Mở file `content.js`, chỉnh cụm `TYPEWRITER_CONFIG` ở đầu file rồi 
 
 ## 💸 DONATE
 
-MB BANK<br>
-PHAM MANH TUAN<br>
-`8701012008`
+- **Ngân hàng:** MB Bank
+- **Chủ tài khoản:** PHAM MANH TUAN
+- **STK:** 8701012008
