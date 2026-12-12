@@ -55,6 +55,14 @@ Hoặc xem danh sách tất cả phiên bản tại trang **[Releases](https://g
 
 Mở file `content.js`, chỉnh cụm `TYPEWRITER_CONFIG` ở đầu file rồi bấm **Reload** extension:
 
+---
+
+## 💸 DONATE
+
+MB BANK 
+PHAM MANH TUAN
+8701012008
+
 - `enabled: true` — Bật hiệu ứng gõ chữ Typewriter (mặc định `false`).
 - `placeholderBadge: " ⚡"` — Đổi hoặc xóa ký hiệu nhận biết sau chữ `Hỏi Gemini`.
 - `monospaceFont: true` — Đổi sang font máy đánh chữ (khi bật Typewriter).
