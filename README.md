@@ -25,7 +25,6 @@ Extension giúp **hết lag ô gõ khi chat dài trên Gemini**, đặc biệt k
 
 Hoặc xem danh sách tất cả phiên bản tại trang **[Releases](https://github.com/PicassTuan/gemini-fast-input/releases/latest)**.
 
-> **Lưu ý:** Tải trực tiếp file `gemini-fast-input.zip` ở link trên thay vì tải `Source code`.
 
 ---
 
